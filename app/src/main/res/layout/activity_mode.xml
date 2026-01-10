@@ -2,7 +2,7 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:orientation="vertical"
     android:padding="16dp"
-    android:background="#A8DCA8"
+    android:background="#1A1A1A"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
@@ -13,7 +13,7 @@
         android:text="Select Mode"
         android:textSize="25sp"
         android:textStyle="bold"
-        android:textColor="@color/black"
+        android:textColor="#FFFFFF"
         android:layout_marginBottom="12dp"/>
 
     <LinearLayout
@@ -49,6 +49,7 @@
             android:layout_height="wrap_content"
             android:backgroundTint="#5069F6"
             android:text="BLUE"/>
+
         <Button
             android:id="@+id/btnnext"
             android:layout_width="0dp"
@@ -65,5 +66,5 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:background="#ffff"/>
+        android:background="#2C2C2C"/>
 </LinearLayout>

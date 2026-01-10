@@ -1,16 +1,54 @@
 <?xml version="1.0" encoding="utf-8"?>
-
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#BC4CAF50">
+    android:background="#1A1A1A"> <TextView
+    android:id="@+id/tvScanHeader"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="QR SCANNER"
+    android:textColor="#FFFFFF"
+    android:textSize="28sp"
+    android:textStyle="bold"
+    android:layout_centerHorizontal="true"
+    android:layout_marginTop="70dp"
+    android:letterSpacing="0.1" />
 
-    <Button
-        android:id="@+id/btnScan"
-        android:layout_width="wrap_content"
+    <LinearLayout
+        android:layout_width="320dp"
         android:layout_height="wrap_content"
-        android:backgroundTint="#FFFF31"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="30dp">
+
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/homechef_logo"
+            android:contentDescription="Chef Icon"
+            android:layout_marginBottom="40dp"
+            app:tint="#FFFFFF" /> <Button
+        android:id="@+id/btnScan"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
         android:text="Scan QR Code"
-        android:textColor="@color/black"
-        android:layout_centerInParent="true"/>
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:backgroundTint="#800000"
+        app:cornerRadius="30dp"
+        android:elevation="10dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Align QR code to start scanning"
+            android:textColor="#AFAFAF"
+            android:layout_marginTop="25dp"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
 </RelativeLayout>
