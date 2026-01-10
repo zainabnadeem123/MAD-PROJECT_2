@@ -40,7 +40,7 @@ public class ChatBot extends AppCompatActivity {
         chatScrollView = findViewById(R.id.chatScrollView);
 
         // Updated model to gemini-1.5-flash as 2.5 is not a standard public version yet
-        GenerativeModel gm = new GenerativeModel("gemini-2.5-flash-lite", "AIzaSyCKrNifetlx5hlmlX5NY-JVUdCTNW9enPY");
+        GenerativeModel gm = new GenerativeModel("gemini-2.5-flash-lite", "THIS IS API KEY");
         model = GenerativeModelFutures.from(gm);
 
         btnSend.setOnClickListener(new View.OnClickListener() {

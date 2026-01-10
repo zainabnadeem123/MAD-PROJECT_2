@@ -55,7 +55,7 @@
             android:layout_width="0dp"
             android:layout_weight="1"
             android:layout_height="wrap_content"
-            android:backgroundTint="#B4B42E"
+            android:backgroundTint="#FF0A12"
             android:textColor="@color/black"
             android:text="Next"
             android:layout_marginLeft="5dp"/>

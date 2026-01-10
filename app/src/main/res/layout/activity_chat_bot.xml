@@ -47,6 +47,8 @@
             android:id="@+id/btnSend"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Send" />
+            android:text="Send"
+            android:textColor="#ffff"
+            android:backgroundTint="#B22222" />
     </LinearLayout>
 </RelativeLayout>
